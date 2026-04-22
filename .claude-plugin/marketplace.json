@@ -1,0 +1,33 @@
+{
+  "name": "regadas-claude-plugins",
+  "owner": {
+    "name": "regadas",
+    "email": "oss@regadas.email"
+  },
+  "metadata": {
+    "description": "Filipe Regadas's Claude Code plugins",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "marimo",
+      "description": "marimo-team/skills bundled as a Claude Code plugin",
+      "version": "0.1.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/marimo-team/skills.git",
+        "sha": "94ae56ea457e24131c1d2369834eb527f87f35f4"
+      },
+      "strict": false,
+      "skills": "./skills",
+      "homepage": "https://github.com/marimo-team/skills",
+      "repository": "https://github.com/marimo-team/skills",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "marimo-team"
+      },
+      "keywords": ["marimo", "notebooks", "data-science", "jupyter"],
+      "category": "data"
+    }
+  ]
+}
